@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#09110E" />
+  <title>Список бажаного Валюсика · Таємний Санта 2026</title>
+  <meta name="description" content="12 перевірених ідей з Amazon.it від 29,90 € до 149,99 € — з живими цінами, оригінальними фото та рулеткою для Санти." />
+
+  <!-- Open Graph / WhatsApp Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="uk_UA" />
+  <meta property="og:title" content="Список бажаного Валюсика · Таємний Санта 2026" />
+  <meta property="og:description" content="12 перевірених ідей з Amazon.it від 29,90 € до 149,99 € — з живими цінами, фото та рулеткою для Санти." />
+  <meta property="og:url" content="https://gitkalenyuk.github.io/valyusyk-santa/" />
+  <meta property="og:image" content="https://gitkalenyuk.github.io/valyusyk-santa/assets/art/og-cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Список бажаного Валюсика · Таємний Санта 2026" />
+  <meta name="twitter:description" content="12 перевірених ідей з Amazon.it від 29,90 € до 149,99 € — з живими цінами, фото та рулеткою для Санти." />
+  <meta name="twitter:image" content="https://gitkalenyuk.github.io/valyusyk-santa/assets/art/og-cover.jpg" />
+
+  <!-- Custom Gold-Star Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309110E'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23D6B26E' stroke-width='1.5' stroke-opacity='0.5'/%3E%3Cpath d='M32 10l4.6 14.8 14.8 4.6-14.8 4.6L32 48.8l-4.6-14.8-14.8-4.6 14.8-4.6z' fill='%23D6B26E'/%3E%3C/svg%3E" />
+
+  <!-- Fonts with Full Cyrillic Support -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="intro-locked">
+  <a class="skip-link" href="#main-content">Перейти до списку бажань</a>
+
+  <!-- Ambient Winter Dust / Snow Canvas (pauses when hidden or reduced-motion) -->
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- Section 0: Interactive Wax-Seal Envelope Intro -->
+  <div id="intro-overlay" class="intro-overlay" role="dialog" aria-modal="true" aria-labelledby="intro-title">
+    <canvas id="intro-canvas" aria-hidden="true"></canvas>
+
+    <button id="intro-skip" class="intro-skip" type="button" aria-label="Пропустити заставку">
+      Пропустити ↗
+    </button>
+
+    <div class="envelope-stage">
+      <div class="envelope-card" id="envelope-card">
+        <div class="envelope-flap" aria-hidden="true"></div>
+        <div class="envelope-inner">
+          <div class="envelope-hairline">
+            <span class="intro-stamp">ТАЄМНИЙ САНТА · ВИДАННЯ 2026</span>
+
+            <h2 id="intro-title" class="intro-title">Для Таємного Санти</h2>
+            <p class="intro-subtitle">Особистий список Валюсика · 12 лотів з Amazon.it</p>
+
+            <div class="seal-wrap">
+              <div class="seal-ring" aria-hidden="true"></div>
+              <button id="wax-seal-btn" class="seal-btn" type="button" aria-label="Зламати сургучну печатку та відкрити список">
+                <img src="assets/art/wax-seal.webp" alt="Сургучна печатка із золотою зіркою" width="160" height="160" />
+              </button>
+            </div>
+
+            <button id="open-envelope-btn" class="btn btn--gold btn--lg intro-cta" type="button">
+              Зламати печатку
+            </button>
+            <p class="intro-hint">Натисни на печатку або кнопку, щоб відкрити конверт</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimal Sticky Header -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand-monogram" aria-label="Валюсик 2026 — на початок">
+        <span class="brand-star" aria-hidden="true">✦</span>
+        <span>ВАЛЮСИК · 26</span>
+      </a>
+      <nav class="header-nav" aria-label="Швидка навігація">
+        <a href="#catalog" class="header-link">Каталог</a>
+        <a href="#roulette" class="btn btn--gold btn--sm">Рулетка</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Section 1: Editorial Hero -->
+    <section id="top" class="hero" aria-labelledby="hero-heading">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow hero-stagger" style="--stagger: 0;">ТАЄМНИЙ САНТА · AMAZON.IT</p>
+          <h1 id="hero-heading" class="hero-title">
+            <span class="line-mask"><span class="line-inner" style="--line: 0;">Дванадцять речей,</span></span>
+            <span class="line-mask"><span class="line-inner" style="--line: 1;">які <em>Валюсик</em> реально</span></span>
+            <span class="line-mask"><span class="line-inner" style="--line: 2;">хоче під ялинку</span></span>
+          </h1>
+          <p class="hero-lead hero-stagger" style="--stagger: 1;">
+            Від японської дамаської сталі до тихої механічної клавіатури з котиком — без натяків, без загадок і з точними посиланнями на потрібні моделі.
+          </p>
+
+          <dl class="hero-facts hero-stagger" style="--stagger: 2;">
+            <div class="fact-item">
+              <dt>Добірка</dt>
+              <dd class="mono">12 лотів</dd>
+            </div>
+            <div class="fact-item">
+              <dt>Бюджет</dt>
+              <dd class="mono">29,90 € — 149,99 €</dd>
+            </div>
+            <div class="fact-item">
+              <dt>Джерело</dt>
+              <dd class="mono">Amazon.it · Живі ціни</dd>
+            </div>
+          </dl>
+
+          <div class="hero-actions hero-stagger" style="--stagger: 3;">
+            <a href="#catalog" class="btn btn--gold btn--lg">Обрати подарунок</a>
+            <a href="#roulette" class="btn btn--ghost btn--lg">Крутити рулетку</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <span class="corner corner--tl" aria-hidden="true"></span>
+            <span class="corner corner--tr" aria-hidden="true"></span>
+            <span class="corner corner--bl" aria-hidden="true"></span>
+            <span class="corner corner--br" aria-hidden="true"></span>
+            <img
+              class="hero-art"
+              src="assets/art/hero-still-life.webp"
+              alt="Зимовий святковий натюрморт: кришталева склянка віскі з димком, ялинова гілка, латунне коліщатко та листівка на темному мармурі"
+              width="720"
+              height="960"
+            />
+          </div>
+          <div class="hero-medallion" aria-hidden="true">
+            <img
+              src="assets/art/valyusyk-santa-emblem.webp"
+              alt=""
+              width="240"
+              height="240"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Dealt Scroll-Linked Editorial Note (Word-Highlight Moment) -->
+    <section id="note" class="editorial-note" aria-labelledby="note-heading">
+      <div class="wrap note-layout">
+        <div class="note-badge-col">
+          <div class="note-emblem">
+            <img
+              src="assets/art/valyusyk-santa-emblem.webp"
+              alt="Стилізований портрет Валюсика у зимовому пальті"
+              width="144"
+              height="144"
+            />
+          </div>
+          <span class="mono note-tag">ЗАПИСКА ДЛЯ САНТИ</span>
+        </div>
+
+        <div class="note-body-col">
+          <h2 id="note-heading" class="sr-only">Коротке звернення Валюсика до Таємного Санти</h2>
+          <p class="word-highlight-text" id="word-highlight">
+            Любий Санто, тут зібрано рівно дванадцять перевірених бажань — від 29,90 € до 149,99 €. Обирай будь-який варіант під свій бюджет: кожна картка вже веде на правильний колір і точну модель на Amazon.it, щоб тобі не довелося вгадувати.
+          </p>
+
+          <div class="budget-shortcuts" aria-label="Швидкий вибір за бюджетом">
+            <button type="button" class="pill-btn" data-jump-budget="under55">До 55 €</button>
+            <button type="button" class="pill-btn" data-jump-budget="55to85">55 — 85 €</button>
+            <button type="button" class="pill-btn" data-jump-budget="over85">85 €+</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: «Рулетка для Санти» -->
+    <section id="roulette" class="roulette-section" aria-labelledby="roulette-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">ІНТЕРАКТИВНИЙ ПІДБІР</p>
+            <h2 id="roulette-heading" class="section-title">Рулетка для Санти</h2>
+          </div>
+          <p class="section-desc">
+            Не можеш визначитись між ножем з дамаської сталі, коптильнею чи клавіатурою з котиком? Задай бюджет і дозволь випадку вибрати.
+          </p>
+        </div>
+
+        <div class="roulette-shell">
+          <div class="roulette-controls-top">
+            <span class="mono roulette-label">БЮДЖЕТ ОБЕРТАННЯ:</span>
+            <div class="roulette-budget-pills" role="group" aria-label="Бюджет для рулетки">
+              <button type="button" class="chip is-active" data-r-budget="all" aria-pressed="true">Усі 12</button>
+              <button type="button" class="chip" data-r-budget="under55" aria-pressed="false">До 55 €</button>
+              <button type="button" class="chip" data-r-budget="55to85" aria-pressed="false">55–85 €</button>
+              <button type="button" class="chip" data-r-budget="over80" aria-pressed="false">Топ 80 €+</button>
+            </div>
+          </div>
+
+          <div class="roulette-stage" id="roulette-stage">
+            <div class="roulette-pointer" aria-hidden="true">▼</div>
+            <div class="roulette-viewport" id="roulette-viewport">
+              <div class="roulette-track" id="roulette-track"></div>
+            </div>
+          </div>
+
+          <div class="roulette-footer">
+            <div class="roulette-verdict" id="roulette-verdict" aria-live="polite">
+              <span class="mono verdict-kicker">ГОТОВО ДО СТАРТУ</span>
+              <p class="verdict-text">Натисни кнопку нижче — барабан зупиниться на одному з лотів Валюсика.</p>
+            </div>
+
+            <div class="roulette-actions">
+              <button type="button" id="spin-btn" class="btn btn--gold btn--lg">
+                ✦ Крутити рулетку
+              </button>
+              <div id="roulette-winner-links" class="winner-links" hidden>
+                <button type="button" id="roulette-details-btn" class="btn btn--ghost btn--lg">Деталі лоту</button>
+                <a id="roulette-amazon-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--gold btn--lg">
+                  Amazon.it ↗
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Curated 12-Item Catalogue -->
+    <section id="catalog" class="catalog-section" aria-labelledby="catalog-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">КОЛЕКЦІЯ 2026 · 12 ПОЗИЦІЙ</p>
+            <h2 id="catalog-heading" class="section-title">Увесь список бажань</h2>
+          </div>
+          <p class="section-desc">
+            Оригінальні фото, перевірені ціни в євро та прямі лінки на конкретний варіант кожного товару.
+          </p>
+        </div>
+
+        <!-- Sticky-friendly Filter Bar -->
+        <div class="filter-bar" role="region" aria-label="Фільтри та сортування каталогу">
+          <div class="filter-pills" id="category-filters" role="group" aria-label="Категорії">
+            <button type="button" class="chip is-active" data-cat="all" aria-pressed="true">Усі <span class="mono">12</span></button>
+            <button type="button" class="chip" data-cat="tech" aria-pressed="false">Техно <span class="mono">3</span></button>
+            <button type="button" class="chip" data-cat="craft" aria-pressed="false">Кухня і крафт <span class="mono">5</span></button>
+            <button type="button" class="chip" data-cat="style" aria-pressed="false">Стиль <span class="mono">3</span></button>
+            <button type="button" class="chip" data-cat="cozy" aria-pressed="false">Затишок <span class="mono">1</span></button>
+          </div>
+
+          <div class="filter-right">
+            <button type="button" id="budget-toggle" class="chip chip--budget" aria-pressed="false">
+              До 60 €
+            </button>
+            <label class="sr-only" for="sort-select">Сортування товарів</label>
+            <select id="sort-select" class="sort-select">
+              <option value="default">За списком</option>
+              <option value="asc">Ціна: від меншої</option>
+              <option value="desc">Ціна: від більшої</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="catalog-meta">
+          <span id="catalog-count" class="mono">Показано 12 з 12 лотів</span>
+          <button type="button" id="reset-filters-btn" class="reset-link" hidden>Скинути фільтри</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div id="catalog-grid" class="catalog-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Footer -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <span class="brand-monogram-static">✦ ВАЛЮСИК · ТАЄМНИЙ САНТА 2026</span>
+        <p class="footer-meta mono">Актуальний зріз цін Amazon.it від 02.12.2026</p>
+      </div>
+
+      <div class="footer-actions">
+        <button type="button" id="replay-intro-btn" class="btn btn--ghost">
+          Повторити анімацію конверта
+        </button>
+        <button type="button" id="copy-link-btn" class="btn btn--gold">
+          Скопіювати посилання для WhatsApp
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile-Native Bottom Sheet / Desktop Modal -->
+  <div id="product-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-sheet" id="modal-sheet">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <button type="button" id="modal-close" class="modal-close" aria-label="Закрити вікно деталей">✕</button>
+
+      <div class="modal-content">
+        <div class="modal-media-col">
+          <div class="modal-stage">
+            <img id="modal-img" src="assets/products/01.jpg" alt="" />
+          </div>
+        </div>
+
+        <div class="modal-info-col">
+          <div class="modal-top-meta">
+            <span id="modal-index" class="mono badge-index">№01</span>
+            <span id="modal-category" class="badge-cat">Техно</span>
+            <span id="modal-stock" class="badge-stock">В наявності</span>
+          </div>
+
+          <h3 id="modal-title" class="modal-title"></h3>
+
+          <div class="modal-variant-box">
+            <span class="mono variant-label">ВАЖЛИВО ДЛЯ САНТИ · ОБРАТИ ВАРІАНТ:</span>
+            <strong id="modal-variant" class="variant-value"></strong>
+          </div>
+
+          <div class="modal-price-row">
+            <span id="modal-price" class="modal-price mono"></span>
+            <span id="modal-old-price" class="modal-old-price mono" hidden></span>
+            <span id="modal-discount" class="badge-discount mono" hidden></span>
+          </div>
+
+          <p id="modal-pitch" class="modal-pitch"></p>
+
+          <ul id="modal-specs" class="modal-specs"></ul>
+
+          <div class="modal-cta-row">
+            <a id="modal-amazon-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--gold btn--lg modal-amazon-btn">
+              Відкрити на Amazon.it ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
